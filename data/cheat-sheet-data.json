@@ -19,7 +19,7 @@
                 },
                 "text": {
                     "headline": "Flight",
-                    "text": "<span style='color: #ffffff;'>Well done! You have chosen Flight! If you have the chance, running away is the safest option. Distance is crucial when facing a threat who is larger or faster.</span>"
+                    "text": "<p><span style='color: #ffffff;'><em>WELL DONE! YOU HAVE CHOSEN FLIGHT!/em></span></p><p><span style='color: #ffffff;'>If you have the chance, running away is the safest option. Distance is crucial when facing a threat who is larger or faster.</span></p>"
                 },
                 "type": "overview"
             },
@@ -56,7 +56,7 @@
                 },
                 "text": {
                     "headline": "We know how [it] ends",
-                    "text": "Your blood is aggressively pumped into the arms and legs. Your vision becomes sharper, helping you to find an exit.Your attention locks onto his dead eyes, then you remember you saw the exit door directly behind you as you walked out of the stall. You turn to run but his hand is still on your face."
+                    "text": "<p>Your blood is aggressively pumped into the arms and legs. Your vision becomes sharper, helping you to find an exit.</p><p>Your attention locks onto his dead eyes, then you remember you saw the exit door directly behind you as you walked out of the stall. You turn to run but his hand is still on your face.</p>"
                 }
             },
             {
@@ -74,7 +74,7 @@
                 },
                 "text": {
                     "headline": "There wasn’t going to be any",
-                    "text": "Your blood pumps forcefully into your legs and you persist past his clutches and out the door. You scream “FIRE!” instead of “HELP!”, because that’s the only way to get anyone’s attention in case of any emergency."
+                    "text": "<p>our blood pumps forcefully into your legs and you persist past his clutches and out the door.</p><p>You scream “FIRE!” instead of “HELP!”, because that’s the only way to get anyone’s attention in case of any emergency.</p>"
                 }
             },
             {
