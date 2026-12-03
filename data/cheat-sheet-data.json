@@ -32,8 +32,8 @@
                     "zoom": 3
                 },
                 "media": {
-                    "caption": "Caption goes here",
-                    "credit": "Attribution goes here",
+                    "caption": "",
+                    "credit": "Elisabeth Small",
                     "url": "https://on.soundcloud.com/k47fruY18s7Rsm4B4F"
                 },
                 "text": {
@@ -51,12 +51,12 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": "Elisabeth Small and Don Hertzfeldt",
+                    "url": "https://on.soundcloud.com/CwWtWSyWAb2g9GXMcX"
                 },
                 "text": {
-                    "headline": "Second slide",
-                    "text": "When the second slide loads, we move to a new location. The text here will describe what's noteworthy about the new location."
+                    "headline": "We know how [it] ends",
+                    "text": "Your blood is aggressively pumped into the arms and legs. Your vision becomes sharper, helping you to find an exit.Your attention locks onto his dead eyes, then you remember you saw the exit door directly behind you as you walked out of the stall. You turn to run but his hand is still on your face."
                 }
             },
             {
@@ -69,12 +69,12 @@
                 },
                 "media": {
                     "caption": "",
-                    "credit": "",
-                    "url": ""
+                    "credit": " Elisabeth Small and Don Hertzfeldt",
+                    "url": "https://on.soundcloud.com/v5aqF7KA1NvbiDgChp"
                 },
                 "text": {
-                    "headline": "Third slide",
-                    "text": "The third slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
+                    "headline": "There wasn’t going to be any",
+                    "text": "Your blood pumps forcefully into your legs and you persist past his clutches and out the door. You scream “FIRE!” instead of “HELP!”, because that’s the only way to get anyone’s attention in case of any emergency."
                 }
             },
             {
@@ -91,13 +91,13 @@
                     "url": ""
                 },
                 "text": {
-                    "headline": "Fourth slide",
-                    "text": "The fourth slide zooms to yet another location. Text here will describe what's noteworthy about the new location."
+                    "headline": "DEATH WISH",
+                    "text": "As I ran out of the bathroom into the hallway of the courthouse surrounded by people, I screamed. At the top of my lungs I screamed, “HELP!” No one paid attention. Clerks behind windows who saw me bowed their heads into their papers. Cell phones of bystanders were held closer to block any view of me. The cops and security were no where to be seen. It took several cries for help, shaking people to notice me, until someone finally asked me what was wrong."
                 }
             }
         ],
         "zoomify": {
-            "attribution": "Beth Small",
+            "attribution": "Elisabeth Small",
             "height": 4986,
             "path": "https://cdl-geneseo.github.io/esmall-tiles-one/",
             "width": 3618
